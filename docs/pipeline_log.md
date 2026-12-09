@@ -14484,3 +14484,28 @@ Automated daily research + simulation pipeline. Entries added by scheduled agent
 21:07:17 [INFO] Total raw trades fetched: 0
 21:07:17 [ERROR] No trades returned. The CLOB API may not expose wallet addresses in this endpoint. Consider using Polygon RPC or Dune Analytics as alternative data sources.
 ```
+
+## 2026-12-09 — Automated Pipeline Run
+
+**New PMXT files:** 0
+
+### Wallet screening
+```
+23:52:08 [INFO] === Polymarket Wallet Screener ===
+23:52:08 [INFO]   Min trades: 20
+23:52:08 [INFO]   Min win rate: 55%
+23:52:08 [INFO]   Min PnL: $1000
+23:52:08 [INFO]   Fetch limit: 1000 trades
+23:52:08 [INFO]   Top wallets: 20
+23:52:08 [INFO]   Markets to scan: 30
+23:52:08 [INFO] Fetching active markets...
+23:52:08 [INFO] Found 60 token IDs across 30 markets
+23:52:14 [INFO]   Fetched 10/60 tokens, 0 trades so far...
+23:52:21 [INFO]   Fetched 20/60 tokens, 0 trades so far...
+23:52:27 [INFO]   Fetched 30/60 tokens, 0 trades so far...
+23:52:34 [INFO]   Fetched 40/60 tokens, 0 trades so far...
+23:52:40 [INFO]   Fetched 50/60 tokens, 0 trades so far...
+23:52:47 [INFO]   Fetched 60/60 tokens, 0 trades so far...
+23:52:47 [INFO] Total raw trades fetched: 0
+23:52:47 [ERROR] No trades returned. The CLOB API may not expose wallet addresses in this endpoint. Consider using Polygon RPC or Dune Analytics as alternative data sources.
+```
